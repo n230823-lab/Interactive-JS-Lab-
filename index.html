@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#">Variables</a>
+            <a href="#">Scope</a>
+            <a href="#">Events</a>
+            <a href="#">Event Triggers</a>
+            <a href="#Popups">popups</a>
+        </nav>
+    </header>
+    <h1>Introduction to javascript</h1>
+    <section>
+        <h2>Javascript</h2>
+            <p>
+                Welcome to JavaScript Learning Website.
+                This website provides basic JavaScript concepts
+                with descriptions, syntax and examples.
+            </p>
+            <button>Click here to learn js</button>
+    </section>
+
+    <section id="variables">
+            <h2>JavaScript Variables</h2>
+            <p>Variables are containers used to store data values in JavaScript.</p>
+
+            <h3>Types of Variables</h3>
+            <p><b>1.Var:</b>Used to declare variables that can be updated and redeclared.</p>
+            <p><b>2.let:</b>Used to declare variables whose values can be updated but not redeclared in the same scope.</p>
+            <p><b>3.const:</b>Used to declare variables that cannot be reassigned.</p>
+            <section>
+                <h3 id="Example">Example</h3>
+                <pre>
+            let x = 10;
+            let y = 20;
+            let sum = x + y;
+                </pre>  
+                <button onclick="showVariables()">Try It</button>
+                <p id="result"></p>
+            </section>
+            
+
+    </section>
+    <section id="scope">
+        <h2>JavaScript Scope</h2>
+        <p>Scope determines where variables can be accessed in a program.</p>
+
+        <h3>Types of Scope</h3>
+
+        <p><b>1. Global Scope:</b> Variables can be accessed throughout their accessible program scope.</p>
+
+        <p><b>2. Function Scope:</b> Variables can be accessed only inside the function where they are declared.</p>
+
+        <p><b>3. Block Scope:</b> Variables declared with let and const are accessible only inside their block.</p>
+        <p><b>4. Lexical Scope:</b> Inner functions can access variables from their outer functions.</p>
+        <section>
+        <div class="example">
+        <h3>Example 1: Global Scope</h3>
+
+        <pre>
+        let name = "JavaScript";
+
+        function display() {
+            console.log(name);
+        }
+        display();
+        </pre>
+
+        <button onclick="scope1()">Try It</button>
+        <p id="output1"></p>
+        </div>
+        </section>
+        <section>
+    <div class="example">
+        <h3>Example 2: Function Scope</h3>
+
+        <pre>
+        function display() {
+            var age = 20;
+            console.log(age);
+        }
+        display();
+        </pre>
+
+        <button onclick="scope2()">Try It</button>
+        <p id="output2"></p>
+    </div>    
+    </section>
+    <section>
+     <div class="example">
+        <h3>Example 3: Local Scope</h3>
+
+        <pre>
+function student() {
+    let marks = 90;
+    console.log(marks);
+}
+student();
+        </pre>
+
+        <button onclick="scope3()">Try It</button>
+        <p id="output3"></p>
+    </div>
+
+    </section>
+    <!-- Example 4 -->
+     <section>
+    <div class="example">
+        <h3>Example 4: Block Scope</h3>
+
+        <pre>
+{
+    let x = 10;
+    console.log(x);
+}
+        </pre>
+
+        <button onclick="scope4()">Try It</button>
+        <p id="output4"></p>
+    </div>
+    </section>
+    
+     </section>
+    <section id="events">
+        <h2>JavaScript Events</h2>
+
+        <p>Events are actions or occurrences that happen in the browser and can be detected by JavaScript.</p>
+
+        <h3>Types of Events</h3>
+
+        <p><b>1. Mouse Events:</b> Occur when users interact with the mouse, such as click, double-click and mouseover.</p>
+
+        <p><b>2. Keyboard Events:</b> Occur when users press or release keyboard keys, such as keydown and keyup.</p>
+
+        <p><b>3. Form Events:</b> Occur when users interact with form elements, such as submit, change and input.</p>
+
+        <p><b>4. Window Events:</b> Occur during browser activities, such as load, resize and scroll.</p>
+    </section>
+    <section id="triggers">
+        <h2>JavaScript Event Triggers</h2>
+
+        <p>Event triggers allow JavaScript to initiate events programmatically on HTML elements.</p>
+
+        <h3>Common Event Trigger Methods</h3>
+
+        <p><b>1. click():</b> Triggers a click event on an HTML element.</p>
+
+        <p><b>2. dispatchEvent():</b> Manually dispatches a specified event on an HTML element.</p>
+
+        <p><b>3. CustomEvent():</b> Creates a custom event that can be dispatched on an HTML element.</p>
+    </section>
+   
+    <section id="popups">
+        <h2>JavaScript Popup Boxes</h2>
+
+        <p>Popup boxes are used to display messages or collect information from users through dialog boxes.</p>
+
+        <h3>Types of Popup Boxes</h3>
+
+        <p><b>1. alert():</b> Displays a message with an OK button.</p>
+
+        <p><b>2. confirm():</b> Displays a message with OK and Cancel buttons and returns a Boolean value.</p>
+
+        <p><b>3. prompt():</b> Displays a message with an input field to collect information from the user.</p>
+    </section>
+    
+    <!-- <button onclick="alert('hello')">click me</button>
+    <script>
+        document.write("hello world")
+    </script> -->
+
+</body>
+</html>
