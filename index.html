@@ -3,180 +3,292 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>BiteBox | RGUKT Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-    <link rel="stylesheet" href="style.css" >
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="#Home">Home</a>
-            <a href="#">Variables</a>
-            <a href="#">Scope</a>
-            <a href="#">Events</a>
-            <a href="#">Event Triggers</a>
-            <a href="#Popups">popups</a>
-        </nav>
-    </header>
-    <h1>Introduction to javascript</h1>
-    <section>
-        <h2>Javascript</h2>
-            <p>
-                Welcome to JavaScript Learning Website.
-                This website provides basic JavaScript concepts
-                with descriptions, syntax and examples.
-            </p>
-            <button>Click here to learn js</button>
-    </section>
 
-    <section id="variables">
-            <h2>JavaScript Variables</h2>
-            <p>Variables are containers used to store data values in JavaScript.</p>
+<header class="navbar">
+    <a href="#home" class="logo">BITE<span>BOX.</span></a>
 
-            <h3>Types of Variables</h3>
-            <p><b>1.Var:</b>Used to declare variables that can be updated and redeclared.</p>
-            <p><b>2.let:</b>Used to declare variables whose values can be updated but not redeclared in the same scope.</p>
-            <p><b>3.const:</b>Used to declare variables that cannot be reassigned.</p>
-            <section>
-                <h3 id="Example">Example</h3>
-                <pre>
-            let x = 10;
-            let y = 20;
-            let sum = x + y;
-                </pre>  
-                <button onclick="showVariables()">Try It</button>
-                <p id="result"></p>
-            </section>
-            
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">Variables</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#triggers">Triggers</a>
+        <a href="#popups">Popups</a>
+        <a href="#menu">Menu</a>
+    </nav>
 
-    </section>
-    <section id="scope">
-        <h2>JavaScript Scope</h2>
-        <p>Scope determines where variables can be accessed in a program.</p>
+    <button id="themeBtn" class="theme-btn">☾</button>
+    <a href="#cart" class="cart-link">Cart <span id="cartCountTop">0</span></a>
+</header>
 
-        <h3>Types of Scope</h3>
-
-        <p><b>1. Global Scope:</b> Variables can be accessed throughout their accessible program scope.</p>
-
-        <p><b>2. Function Scope:</b> Variables can be accessed only inside the function where they are declared.</p>
-
-        <p><b>3. Block Scope:</b> Variables declared with let and const are accessible only inside their block.</p>
-        <p><b>4. Lexical Scope:</b> Inner functions can access variables from their outer functions.</p>
-        <section>
-        <div class="example">
-        <h3>Example 1: Global Scope</h3>
-
-        <pre>
-        let name = "JavaScript";
-
-        function display() {
-            console.log(name);
-        }
-        display();
-        </pre>
-
-        <button onclick="scope1()">Try It</button>
-        <p id="output1"></p>
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">FRESH • QUICK • CAMPUS FAVOURITES</span>
+        <h1>Good food.<br><span>Good mood.</span></h1>
+        <p>Your campus cravings are just one click away.
+           Explore delicious food and order your favourites.</p>
+        <a href="#menu" class="primary-btn">Explore Menu →</a>
+        <div class="hero-stats">
+            <div><strong>5+</strong><small>Food choices</small></div>
+            <div><strong>Easy</strong><small>Ordering</small></div>
+            <div><strong>Fresh</strong><small>Every day</small></div>
         </div>
-        </section>
-        <section>
-    <div class="example">
-        <h3>Example 2: Function Scope</h3>
-
-        <pre>
-        function display() {
-            var age = 20;
-            console.log(age);
-        }
-        display();
-        </pre>
-
-        <button onclick="scope2()">Try It</button>
-        <p id="output2"></p>
-    </div>    
-    </section>
-    <section>
-     <div class="example">
-        <h3>Example 3: Local Scope</h3>
-
-        <pre>
-function student() {
-    let marks = 90;
-    console.log(marks);
-}
-student();
-        </pre>
-
-        <button onclick="scope3()">Try It</button>
-        <p id="output3"></p>
     </div>
 
-    </section>
-    <!-- Example 4 -->
-     <section>
-    <div class="example">
-        <h3>Example 4: Block Scope</h3>
-
-        <pre>
-{
-    let x = 10;
-    console.log(x);
-}
-        </pre>
-
-        <button onclick="scope4()">Try It</button>
-        <p id="output4"></p>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900"
+             alt="Fresh food bowl">
+        <div class="floating-note">🍽️ Made for your cravings!</div>
     </div>
-    </section>
-    
-     </section>
-    <section id="events">
-        <h2>JavaScript Events</h2>
+</section>
 
-        <p>Events are actions or occurrences that happen in the browser and can be detected by JavaScript.</p>
+<!-- VARIABLES -->
+<section class="section" id="variables">
+    <div class="section-heading">
+        <span class="tag">MODULE 01</span>
+        <h2>JavaScript Variables <span>& Scope</span></h2>
+        <p>Variables store data. Scope determines where a variable can be accessed.</p>
+    </div>
 
-        <h3>Types of Events</h3>
+    <div class="three-grid">
+        <div class="concept-card">
+            <h3>var</h3>
+            <p>Function-scoped or globally scoped. It can be reassigned and redeclared.</p>
+        </div>
+        <div class="concept-card">
+            <h3>let</h3>
+            <p>Block-scoped. It can be reassigned but cannot be redeclared in the same scope.</p>
+        </div>
+        <div class="concept-card">
+            <h3>const</h3>
+            <p>Block-scoped. It cannot be reassigned or redeclared in the same scope.</p>
+        </div>
+    </div>
 
-        <p><b>1. Mouse Events:</b> Occur when users interact with the mouse, such as click, double-click and mouseover.</p>
+    <div class="demo-panel">
+        <h3>Explore the four types of scope</h3>
+        <p>Global, Function, Block and Lexical Scope examples.</p>
+        <button class="primary-btn" id="scopeBtn">Explore Variable Scope</button>
+        <pre id="scopeOut">Your scope results will appear here.</pre>
+    </div>
+</section>
 
-        <p><b>2. Keyboard Events:</b> Occur when users press or release keyboard keys, such as keydown and keyup.</p>
+<!-- FUNCTIONS -->
+<section class="section alternate" id="functions">
+    <div class="section-heading">
+        <span class="tag">MODULE 02</span>
+        <h2>JavaScript <span>Functions</span></h2>
+        <p>A function is a reusable block of code designed to perform a particular task.</p>
+    </div>
 
-        <p><b>3. Form Events:</b> Occur when users interact with form elements, such as submit, change and input.</p>
+    <div class="three-grid">
+        <div class="concept-card"><h3>Function Declaration</h3>
+            <p>Defined using the function keyword and a function name.</p></div>
+        <div class="concept-card"><h3>Function Expression</h3>
+            <p>A function assigned to a variable.</p></div>
+        <div class="concept-card"><h3>Arrow Function</h3>
+            <p>A shorter way of writing function expressions using =&gt;.</p></div>
+        <div class="concept-card"><h3>Anonymous Function</h3>
+            <p>A function without a name, often used as a callback.</p></div>
+        <div class="concept-card"><h3>IIFE</h3>
+            <p>A function that executes immediately after it is defined.</p></div>
+    </div>
 
-        <p><b>4. Window Events:</b> Occur during browser activities, such as load, resize and scroll.</p>
-    </section>
-    <section id="triggers">
-        <h2>JavaScript Event Triggers</h2>
+    <div class="demo-panel">
+        <h3>Execute Function Examples</h3>
+        <div class="button-group">
+            <button class="small-btn" id="declBtn">Function Declaration</button>
+            <button class="small-btn" id="exprBtn">Function Expression</button>
+            <button class="small-btn" id="arrowBtn">Arrow Function</button>
+            <button class="small-btn" id="anonBtn">Anonymous Function</button>
+            <button class="small-btn" id="iifeBtn">IIFE</button>
+        </div>
+        <pre id="funcOut">Click a button to see the function result.</pre>
+        <p class="hint">Examples demonstrate functions with/without parameters and return values.</p>
+    </div>
+</section>
 
-        <p>Event triggers allow JavaScript to initiate events programmatically on HTML elements.</p>
+<!-- EVENTS -->
+<section class="section" id="events">
+    <div class="section-heading">
+        <span class="tag">MODULE 03</span>
+        <h2>JavaScript <span>Events</span></h2>
+        <p>Events are actions detected by the browser. JavaScript responds by executing functions.</p>
+    </div>
 
-        <h3>Common Event Trigger Methods</h3>
+    <div class="event-grid">
+        <div class="demo-panel">
+            <h3>Mouse Events</h3>
+            <p>Try click, double-click, mouseover, mouseout, mousedown, mouseup and mousemove.</p>
+            <div id="mouseBox" class="mouse-box">Interact with this box</div>
+        </div>
 
-        <p><b>1. click():</b> Triggers a click event on an HTML element.</p>
+        <div class="demo-panel">
+            <h3>Keyboard Events</h3>
+            <p>Type in the input to test keydown and keyup.</p>
+            <input type="text" id="keyInput" placeholder="Type something here">
+        </div>
 
-        <p><b>2. dispatchEvent():</b> Manually dispatches a specified event on an HTML element.</p>
+        <div class="demo-panel">
+            <h3>Form Events</h3>
+            <p>Test input, change, focus, blur and submit events.</p>
+            <form id="demoForm">
+                <input type="text" id="nameField" placeholder="Enter your name" required>
+                <select id="mealField">
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Snacks">Snacks</option>
+                </select>
+                <button class="primary-btn" type="submit">Submit Form</button>
+            </form>
+        </div>
 
-        <p><b>3. CustomEvent():</b> Creates a custom event that can be dispatched on an HTML element.</p>
-    </section>
-   
-    <section id="popups">
-        <h2>JavaScript Popup Boxes</h2>
+        <div class="demo-panel">
+            <h3>Window and Document Events</h3>
+            <p>DOMContentLoaded, load, resize and scroll events.</p>
+            <pre id="windowOut">Waiting for page events...</pre>
+        </div>
+    </div>
 
-        <p>Popup boxes are used to display messages or collect information from users through dialog boxes.</p>
+    <div class="demo-panel">
+        <h3>Event Output</h3>
+        <pre id="eventOut">Detected events will appear here.</pre>
+    </div>
+</section>
 
-        <h3>Types of Popup Boxes</h3>
+<!-- EVENT TRIGGERS -->
+<section class="section alternate" id="triggers">
+    <div class="section-heading">
+        <span class="tag">MODULE 04</span>
+        <h2>Event Triggers <span>& Handling</span></h2>
+        <p>Event handling associates a JavaScript function with an event.</p>
+    </div>
 
-        <p><b>1. alert():</b> Displays a message with an OK button.</p>
+    <div class="three-grid">
+        <div class="concept-card"><h3>Inline Event</h3>
+            <p>Writing an event handler directly inside an HTML element.</p></div>
+        <div class="concept-card"><h3>DOM Event Property</h3>
+            <p>Assigning a function to an event property such as onclick.</p></div>
+        <div class="concept-card"><h3>addEventListener()</h3>
+            <p>Attaches an event handler to an element.</p></div>
+        <div class="concept-card"><h3>removeEventListener()</h3>
+            <p>Removes a previously registered event handler.</p></div>
+    </div>
 
-        <p><b>2. confirm():</b> Displays a message with OK and Cancel buttons and returns a Boolean value.</p>
+    <div class="demo-panel">
+        <h3>Try Event Handling and Triggers</h3>
+        <div class="button-group">
+            <button class="small-btn" onclick="inlineHandler()">Inline Event</button>
+            <button class="small-btn" id="propBtn">onclick Property</button>
+            <button class="small-btn" id="listenerTarget">Listener Target</button>
+            <button class="small-btn" id="triggerBtn">Trigger Event</button>
+            <button class="small-btn" id="autoBtn">Auto Add to Cart</button>
+            <button class="small-btn" id="removeBtn">Remove Event Listener</button>
+            <button class="small-btn" id="customBtn">Generate Custom Event</button>
+        </div>
+        <pre id="triggerOut">Event handling results will appear here.</pre>
+    </div>
+</section>
 
-        <p><b>3. prompt():</b> Displays a message with an input field to collect information from the user.</p>
-    </section>
-    
-    <!-- <button onclick="alert('hello')">click me</button>
-    <script>
-        document.write("hello world")
-    </script> -->
+<!-- POPUPS -->
+<section class="section" id="popups">
+    <div class="section-heading">
+        <span class="tag">MODULE 05</span>
+        <h2>JavaScript <span>Popup Boxes</span></h2>
+        <p>Popup boxes display messages, request confirmation or collect simple input.</p>
+    </div>
+
+    <div class="three-grid">
+        <div class="concept-card">
+            <h3>Alert Box</h3>
+            <p>Displays a message with an OK button.</p>
+            <button class="small-btn" id="alertBtn">Show Alert</button>
+        </div>
+        <div class="concept-card">
+            <h3>Confirm Box</h3>
+            <p>Displays OK and Cancel buttons and returns true or false.</p>
+            <button class="small-btn" id="confirmBtn">Confirm Action</button>
+        </div>
+        <div class="concept-card">
+            <h3>Prompt Box</h3>
+            <p>Requests input and returns the entered string or null.</p>
+            <button class="small-btn" id="promptBtn">Enter Your Name</button>
+        </div>
+    </div>
+    <div class="demo-panel">
+        <h3>Popup Output</h3>
+        <pre id="popupOut">Popup results will appear here.</pre>
+    </div>
+</section>
+
+<!-- FOOD MENU -->
+<section class="section alternate" id="menu">
+    <div class="section-heading">
+        <span class="tag">THE CANTEEN MENU</span>
+        <h2>Find Your <span>Favourite Food</span></h2>
+        <p>Choose your favourite dishes and add them to your cart.</p>
+    </div>
+
+    <div class="menu-tools">
+        <input type="search" id="search" placeholder="Search food items...">
+        <div id="categoryFilters" class="button-group">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Meals">Meals</button>
+            <button class="filter-btn" data-category="Snacks">Snacks</button>
+            <button class="filter-btn" data-category="Drinks">Drinks</button>
+        </div>
+    </div>
+
+    <div id="foodList" class="food-grid"></div>
+</section>
+
+<!-- CART -->
+<section class="section" id="cart">
+    <div class="section-heading">
+        <span class="tag">YOUR ORDER</span>
+        <h2>Shopping <span>Cart</span></h2>
+        <p>Your selected items and bill summary.</p>
+    </div>
+
+    <div class="cart-panel">
+        <div class="cart-heading">
+            <h3>🛒 Your Cart</h3>
+            <span id="cartCount">0 items</span>
+        </div>
+
+        <div id="cartItems">
+            <p class="empty-cart">Your cart is empty. Add some delicious food!</p>
+        </div>
+
+        <div class="bill">
+            <p>Subtotal <strong id="subtotal">₹0.00</strong></p>
+            <p>Discount (10%) <strong id="discount">-₹0.00</strong></p>
+            <p>GST (5%) <strong id="gst">₹0.00</strong></p>
+            <div class="bill-total">
+                <span>Grand Total</span>
+                <strong id="grandTotal">₹0.00</strong>
+            </div>
+        </div>
+
+        <button class="primary-btn order-btn" id="orderBtn">Place Your Order →</button>
+        <p id="orderMsg" class="order-message"></p>
+    </div>
+</section>
+
+<footer>
+    <a href="#home" class="logo">BITE<span>BOX.</span></a>
+    <p>Made with ❤️ for RGUKT students</p>
+    <p class="footer-small">Interactive JavaScript Lab • HTML, CSS & JavaScript</p>
+</footer>
+
+<button id="backTop" title="Back to top">↑</button>
+<div id="toast" class="toast">Added to cart!</div>
 
 </body>
 </html>
